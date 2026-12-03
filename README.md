@@ -8,7 +8,7 @@ L’Arbre des croyances – Le Radeau des cimes. Un jeu immersif d’exploration
 
 Un projet original de création ludique, philosophique et numérique développé par AlturLab.
 
-« collaboration wanted 
+« collaboration wanted lien: https://github.com/AlturForge/arbre-des-croyances/issues/1
 
 ## 1. Origine du projet
 
