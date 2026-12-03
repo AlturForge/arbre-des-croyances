@@ -279,3 +279,78 @@ Un projet AlturLab.
 www.alturlab.org
 
 *Voyager dans ses croyances pour apprendre à penser plus librement.*
+
+---
+
+## 13. Journal de reprise — 3 décembre 2026
+
+**Nom courant : Le Jardin des croyances.** Le nom technique du dépôt reste `arbre-des-croyances`. Le concept fondateur ci-dessus est conservé. L'objectif immédiat est de valider la continuité entre le film introductif et un oracle réellement interactif, avant de perfectionner le film.
+
+### État validé
+
+- Piper TTS Reader Windows fonctionne localement, avec la voix française canadienne Gilles. Le moteur en ligne de commande a également été testé avec succès dans PowerShell (phrase du perroquet violet).
+- Un générateur par lots `Generer-Audio.bat` a été créé sur le PC. Il lit tous les fichiers TXT du dossier `Textes` et produit les WAV correspondants dans `Audio`. Deux essais simultanés et les narrations définitives ont été écoutés et validés par l'auteur. Un double-clic suffit ; inutile de rouvrir PowerShell ou Piper Reader.
+- Trois narrations existent : accueil, explication devant la passerelle, arrivée à l'arbre. Les textes sont écrits par l'auteur, avec une légère mise en forme. Ne pas les réécrire sans accord.
+- Neuf illustrations récentes ont été transmises dans ChatGPT et l'auteur les a également regroupées dans son dossier Images. Certaines pièces jointes de conversations anciennes peuvent expirer : conserver les originaux hors du chat.
+- Film V1 réalisé puis visionné par l'auteur ; synchronisation validée.
+- Film V2 réalisé puis visionné : trois narrations, voix ralentie de 20 % sans changement de hauteur, animation de décollage réutilisée, traversée contemplative, première ambiance jungle synthétique. Durée annoncée 3 min 43 s, HD 720p. Le résultat constitue une épreuve, pas une version finale.
+- Nouvelle illustration panoramique de l'oracle réalisée : l'auteur lui-même incarne le personnage devant la cabane en hauteur ; paysage étendu sur la gauche pour laisser place à l'arrivée du dirigeable. L'aéronef présent dans ce décor peut être celui de l'oracle, différent du véhicule du joueur.
+- Prototype local `Oracle_test.html` essayé dans Chrome : **saisie écrite et déroulement des quatre questions fonctionnels**. Microphone refusé avec le message **not allowed**. Pas de véritable IA branchée à ce stade, ni de voix interactive connectée.
+- Site de présentation : l'auteur a sélectionné la branche main et enregistré la configuration GitHub Pages. URL attendue : https://alturforge.github.io/arbre-des-croyances/ ; accessibilité effective non vérifiée dans cette session.
+
+### Organisation locale et transfert
+
+Le dossier de travail est sur le Bureau du PC Windows : Jardin des croyances. Il contient les sous-dossiers Audio, Textes, Images et le fichier Generer-Audio.bat. Piper est dans un dossier distinct sur le Bureau, avec son moteur et ses modèles ONNX et JSON. Le générateur recherche le modèle contenant gilles dans le dossier models/FR, puis appelle piper-runtime/piper.exe. En cas de transfert vers un autre ordinateur, adapter le chemin de base du script. Conserver le dossier Piper complet, notamment les DLL, données linguistiques et les deux fichiers du modèle. L'auteur utilise un clavier Apple sur Windows : préférer les commandes complètes à copier-coller et la souris, ne pas supposer que les raccourcis Windows fonctionnent.
+
+Ne pas publier les chemins absolus contenant le nom du compte Windows dans ce dépôt potentiellement public. Les chemins relatifs suffisent ; le chemin exact est déjà dans le script local. Recette du script : se placer dans son propre dossier, vérifier moteur et modèle, créer Audio si nécessaire, puis pour chaque fichier Textes/*.txt appeler Piper avec --model et --output_file Audio/<nom>.wav, en passant le texte sur l'entrée standard. Le fichier WAV est remplacé à chaque génération. Vérifier le contenu des TXT enregistrés et écouter les nouveaux WAV.
+
+### Inventaire de production à sauvegarder
+
+Noms des fichiers connus (présence sur GitHub non établie ; ne pas confondre ce journal avec une sauvegarde des fichiers binaires) :
+- 01_jardin.txt et 01_jardin.wav : accueil ; durée WAV annoncée 18,29 s avant ralentissement.
+- 02_jardin.txt et 02_jardin.wav : arrivée à l'arbre et oracle ; durée annoncée 24,77 s avant ralentissement.
+- Texte supplémentaire devant le dirigeable : initialement proposé comme 03_jardin.txt ; WAV reçu sous le nom « 02_devant le dirigable.wav », durée annoncée 1 min 57 s avant ralentissement. Vérifier le nom réel du TXT sur le PC. Ne pas écraser le texte de l'oracle.
+- Jardin_9_images.zip : neuf illustrations récentes.
+- Jardin_des_croyances_V1.mp4 et Jardin_des_croyances_V2.mp4.
+- Oracle_test.html.
+- Illustration panoramique « l_oracle_au_cœur_des_brumes_dorées.png ».
+- Generer-Audio.bat et dossier Piper complet.
+
+### Déroulement audiovisuel retenu
+
+1. Plan fixe : les deux hommes devant la serre et le bureau d'accueil du jardin. Gilles accueille le visiteur et annonce un outil de structuration de l'univers intérieur.
+2. Passerelle d'embarquement du jardin botanique du Menumbe : longue narration expliquant les croyances non limitées à la religion, leur diversité, leurs héritages familiaux et historiques, et la forêt comme représentation arborescente des domaines de vie. Exemples détaillés : amour et travail. Hommage à Francis Hallé et à l'exploration scientifique de la canopée par le Radeau des cimes.
+3. Décollage et traversée : **dirigeable**, pas montgolfière. Pas de voix pendant le voyage. Bruits naturels de jungle souhaités, à perfectionner. Faire réellement se déplacer l'aéronef dans les paysages, pas seulement la caméra.
+4. Arrivée à l'arbre choisi, devant la cabane : Gilles présente l'oracle et The Work. Le visiteur est invité à poser une question ou formuler une croyance à examiner.
+5. Passage du film à l'interface interactive : objectif prioritaire de la prochaine séance.
+
+### Textes de référence (extraits validés)
+
+Accueil : « Bienvenue dans le Jardin des croyances. Nous allons ici vous proposer de vous imprégner d'une nouvelle manière de vous représenter votre univers intérieur. Nous vous proposons un outil de structuration de cet univers, qui vous permettra de mieux l'appréhender. C'est cela que nous espérons vous faire découvrir à travers ce voyage. »
+
+Arrivée : « Vous voici arrivé dans l'arbre que vous avez choisi. L'oracle va maintenant vous accueillir et vous accompagner dans l'exploration des fondements de l'une de vos croyances. Cet oracle s'inspire de la méthode développée par Byron Katie, appelée The Work, qui repose sur quatre questions fondamentales. Vous pouvez maintenant poser votre question, ou simplement décrire une croyance qui vous gêne, vous interroge ou que vous aimeriez examiner. »
+
+Le texte long d'embarquement doit être récupéré intégralement du dossier Textes, et non reconstitué d'après le résumé. L'auteur souhaite des textes approfondis, non une succession de slogans de trente secondes. Éviter de qualifier l'expérience de « pédagogique » : préférer l'idée de s'imprégner d'une représentation de son univers intérieur.
+
+### Oracle : architecture et reprise technique
+
+- Entrée : microphone dans le navigateur avec alternative de saisie écrite.
+- Reconnaissance vocale : premier essai Web Speech API de Chrome ; peut nécessiter Internet. Les autorisations de microphone de Windows sont déjà activées selon l'auteur. Le refus not allowed reste à résoudre. **Prochaine action : publier le prototype sur une origine HTTPS (GitHub Pages ou serveur approprié), vérifier les permissions du site et tester le microphone.** Dans Chrome, chrome://settings/content/microphone permet de vérifier les réglages. Ne pas répéter les étapes Windows déjà validées sans raison.
+- Dialogue : intégrer un modèle d'IA réellement conversationnel, avec état du dialogue et une question à la fois. Les quatre questions de la section 4 servent de trame, avec relances adaptées ; ne pas les réciter mécaniquement. Respecter le choix, le silence et la liberté du visiteur. Ne pas contester une situation réelle de danger ou de maltraitance, ni attribuer des croyances au joueur. Pas de diagnostic ni de promesse thérapeutique.
+- Choix du modèle non arrêté : API distante (coûts et confidentialité à évaluer) ou modèle local (Ollama envisagé, matériel à vérifier). GitHub Pages est statique : ne jamais mettre une clé API dans le HTML/JavaScript public ; prévoir un serveur intermédiaire sécurisé si API distante.
+- Sortie vocale : **Gilles reste le narrateur du film ; l'oracle peut et devrait avoir une autre voix**. Une voix française de synthèse du navigateur ou du système suffit pour le premier essai. Tester speechSynthesis avant d'envisager une nouvelle installation.
+- Pour le prototype, une seule cabane suffit. Valider le passage automatique ou explicite du film au dialogue, l'écoute, les réponses adaptées, la voix et la possibilité d'interrompre ou de quitter.
+- Confidentialité : expliquer le traitement éventuel des paroles par un service distant avant utilisation ; pas d'enregistrement persistant par défaut ; aucune croyance intime dans les logs publics. Prévoir une sortie et, en cas de détresse, une orientation vers une aide humaine appropriée.
+
+### Priorités restantes
+
+1. Sauvegarder les véritables fichiers de production, pas seulement leurs noms dans ce README.
+2. Publier et tester le prototype micro sur HTTPS ; conserver la saisie écrite comme alternative.
+3. Choisir et brancher le modèle d'IA, tester le dialogue réel et la voix distincte de l'oracle.
+4. Relier le film V2 à cette interface et faire un essai complet.
+5. Seulement ensuite : améliorer le rythme du film, les mouvements réels du dirigeable, les paysages d'arrivée, et les sons de jungle authentiques avec droits de réutilisation vérifiés.
+6. Développer le choix des arbres, la cartographie, le carnet confidentiel et les retours entre escales.
+
+**Continuité hors du PC actuel :** prévoir une copie portable du projet et de Piper avant le départ du 7 décembre. Un NAS Synology peut servir au stockage et éventuellement héberger un service de synthèse et/ou d'IA selon son modèle, son système et ses ressources. Ne pas présumer que le programme Windows peut tourner directement sur le NAS. L'architecture et la sécurité de l'accès distant restent à étudier avec un informaticien.
+
+**Point d'arrêt exact :** film V2 visionné, nouveau panorama de l'oracle accepté, prototype écrit fonctionnel, micro refusé, autorisations Windows déjà activées. Aucune connexion à une IA réelle ni intégration finale film-oracle validée. Reprendre ici.
