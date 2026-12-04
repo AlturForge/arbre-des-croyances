@@ -1,6 +1,6 @@
 # Le Jardin des croyances
 
-[Cherche collaboration](https://github.com/AlturForge/arbre-des-croyances/issues/1)
+[Read in English](README.en.md) · [Cherche collaboration](https://github.com/AlturForge/arbre-des-croyances/issues/1)
 
 À bord du Radeau des cimes, vous survolez une forêt. Combien d’arbres faudrait-il pour représenter tout ce que vous croyez ? Combien de branches pour les seules convictions que vous avez acquises à l’école ? Au fil des parties, vous dessinez votre forêt personnelle. Vous pouvez passer une séance entière à en cartographier un arbre ou vous arrêter sur une seule branche pour examiner une croyance avec l’oracle.
 
