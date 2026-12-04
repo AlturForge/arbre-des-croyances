@@ -1,6 +1,6 @@
 # Le Jardin des croyances
 
-[Read in English](README.en.md) · [Cherche collaboration](https://github.com/AlturForge/arbre-des-croyances/issues/1)
+[Read in English](README.en.md) · [Leer en español](README.es.md) · [Cherche collaboration](https://github.com/AlturForge/arbre-des-croyances/issues/1)
 
 Ce jeu est né de conversations sur l’épistémologie avec mon professeur de sciences. Elles m’ont amené à me demander sur quoi je m’appuie quand je dis « je sais » ou « je crois ».
 
