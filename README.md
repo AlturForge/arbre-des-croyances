@@ -4,9 +4,9 @@
 
 Mes conversations sur l’épistémologie avec mon professeur de sciences m’ont inspiré une façon de questionner les certitudes et de montrer comment nos croyances se tiennent entre elles. Un jour, on m’a dit : « Ce que tu fais, c’est passionnant. Tu devrais en faire un jeu de société ! » L’idée m’a suivi pendant des années, jusqu’à prendre la forme d’un jardin où chacun peut cartographier ses croyances.
 
-À bord du Radeau des cimes, vous survolez une forêt. Combien d’arbres faudrait-il pour représenter tout ce que vous croyez ? Combien de branches pour les seules convictions que vous avez acquises à l’école ? Au fil des parties, vous dessinez votre forêt personnelle. Vous pouvez passer une séance entière à en cartographier un arbre ou vous arrêter sur une seule branche pour examiner une croyance avec l’oracle.
+Le Jardin des croyances est un jeu immersif où le joueur cartographie ses croyances et peut les réexaminer avec l’oracle, puis les reformuler s’il le souhaite.
 
-[Découvrir le site de présentation](https://alturforge.github.io/arbre-des-croyances/)
+[Découvrir le Jardin en images](https://alturforge.github.io/arbre-des-croyances/#galerie)
 
 **Où en est le projet ?** Le concept du jeu et ses textes sont le fruit d’une longue réflexion. Les premiers essais m’ont permis de préciser le parcours du joueur. Je cherche aujourd’hui des partenaires techniques pour donner vie à la forêt interactive et à son oracle.
 
