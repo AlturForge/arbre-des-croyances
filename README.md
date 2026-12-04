@@ -10,8 +10,6 @@ Le Jardin des croyances est un jeu immersif où le joueur cartographie ses croya
 
 **Où en est le projet ?** Le concept du jeu et ses textes sont le fruit d’une longue réflexion. Les premiers essais m’ont permis de préciser le parcours du joueur. Je cherche aujourd’hui des partenaires techniques pour donner vie à la forêt interactive et à son oracle.
 
-Dans le film actuel, on entend les oiseaux et l’on passe devant des arbres. Celui de l’argent porte déjà un nom. Un premier prototype permet de parcourir les quatre questions au clavier. Le survol interactif, la construction des branches par dictée, le compte personnel et le dialogue libre avec l’oracle font partie du jeu à développer.
-
 ## 1. Origine du projet
 
 Nous vivons au milieu d'un ensemble considérable de croyances que nous avons acquises au fil de notre existence. Certaines nous ont été transmises par notre famille, d'autres par l'école, notre culture, notre environnement social, notre profession ou nos expériences personnelles.
