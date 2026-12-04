@@ -2,7 +2,7 @@
 
 [Version française](README.md) · [Leer en español](README.es.md) · [Collaborators wanted](https://github.com/AlturForge/arbre-des-croyances/issues/1)
 
-My conversations about epistemology with my science teacher left me with a habit. When someone seemed a little too quick to declare something a certainty, I would ask what made them so sure. One day someone replied, “What you’re doing is fascinating. You should turn it into a board game!” I carried that idea with me for years. Gradually I began to imagine a garden where anyone could map their beliefs, discover the connections between them and pause over one to ask where it came from.
+After my conversations about epistemology with my science teacher, I think I gradually developed a way of guiding these discussions. When someone was a little quick to take something as certain, I would invite them to explore what other ideas their conviction rested on. I would use their own example to explain how our beliefs fit together and shape the way we see the world. One day someone replied, “What you’re doing is fascinating. You should turn it into a board game!” I carried that idea with me for years. Gradually I began to imagine a garden where anyone could map their beliefs, discover the connections between them and pause over one to ask where it came from.
 
 Aboard the *Radeau des cimes* (Canopy Raft), you fly over a forest. How many trees would it take to represent everything you believe? How many branches just for the convictions you acquired at school? Each time you play, you draw a little more of your own forest. You can spend a whole session mapping one tree, or pause on a single branch to explore a belief with the oracle.
 
