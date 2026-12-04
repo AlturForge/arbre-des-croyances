@@ -4,9 +4,9 @@
 
 Mis conversaciones sobre epistemología con mi profesor de ciencias me inspiraron una forma de cuestionar lo que damos por cierto y de mostrar cómo se enlazan nuestras creencias. Un día alguien me dijo: «¡Esto que haces es fascinante! Deberías convertirlo en un juego de mesa». La idea me acompañó durante años hasta tomar la forma de un jardín donde cada persona puede trazar el mapa de sus creencias.
 
-A bordo del *Radeau des cimes*, la balsa de las copas de los árboles, sobrevuelas un bosque. ¿Cuántos árboles harían falta para representar todo lo que crees? ¿Cuántas ramas necesitarías solo para las convicciones que adquiriste en la escuela? Partida tras partida, vas dibujando tu propio bosque. Puedes dedicar una sesión entera a trazar el mapa de un árbol o detenerte en una sola rama para examinar una creencia con el oráculo.
+El jardín de las creencias es un juego inmersivo en el que cada jugador traza un mapa de sus creencias y puede examinarlas con el oráculo y reformularlas si lo desea.
 
-[Visita la página de presentación del juego](https://alturforge.github.io/arbre-des-croyances/)
+[Descubrir el jardín en imágenes](https://alturforge.github.io/arbre-des-croyances/#galerie)
 
 **¿En qué punto está el proyecto?** El concepto del juego y sus textos son fruto de una larga reflexión. Las primeras pruebas me ayudaron a definir el recorrido del jugador. Ahora busco colaboradores con experiencia técnica para dar vida al bosque interactivo y a su oráculo.
 
