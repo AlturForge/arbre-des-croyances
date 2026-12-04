@@ -2,7 +2,7 @@
 
 [Version française](README.md) · [Read in English](README.en.md) · [Se buscan colaboradores](https://github.com/AlturForge/arbre-des-croyances/issues/1)
 
-A raíz de mis conversaciones sobre epistemología con mi profesor de ciencias, creo que poco a poco fui encontrando mi propia manera de guiar estas conversaciones. Cuando alguien se apresuraba a dar algo por cierto, le invitaba a explorar en qué otras ideas se apoyaba esa convicción. A partir de su propio ejemplo, intentaba explicar cómo se relacionan nuestras creencias y cómo dan forma a nuestra manera de ver el mundo. Un día alguien me respondió: «¡Esto que haces es fascinante! Deberías convertirlo en un juego de mesa». Esa idea me rondó durante años. Poco a poco fui imaginando un jardín donde cada persona pudiera trazar el mapa de sus creencias, descubrir los vínculos entre ellas y detenerse en una para preguntarse de dónde le viene.
+Mis conversaciones sobre epistemología con mi profesor de ciencias me inspiraron una forma de cuestionar lo que damos por cierto y de mostrar cómo se enlazan nuestras creencias. Un día alguien me dijo: «¡Esto que haces es fascinante! Deberías convertirlo en un juego de mesa». La idea me acompañó durante años hasta tomar la forma de un jardín donde cada persona puede trazar el mapa de sus creencias.
 
 A bordo del *Radeau des cimes*, la balsa de las copas de los árboles, sobrevuelas un bosque. ¿Cuántos árboles harían falta para representar todo lo que crees? ¿Cuántas ramas necesitarías solo para las convicciones que adquiriste en la escuela? Partida tras partida, vas dibujando tu propio bosque. Puedes dedicar una sesión entera a trazar el mapa de un árbol o detenerte en una sola rama para examinar una creencia con el oráculo.
 
