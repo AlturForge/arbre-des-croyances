@@ -1,6 +1,6 @@
 # The Garden of Beliefs
 
-[Version française](README.md) · [Collaborators wanted](https://github.com/AlturForge/arbre-des-croyances/issues/1)
+[Version française](README.md) · [Leer en español](README.es.md) · [Collaborators wanted](https://github.com/AlturForge/arbre-des-croyances/issues/1)
 
 This game grew out of conversations about epistemology with my science teacher. They got me thinking about what I’m basing a claim on when I say “I know” or “I believe.”
 
