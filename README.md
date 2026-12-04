@@ -1,14 +1,28 @@
-# arbre-des-croyances
- Les GitHub sont faits pour être des lieux de Collaboration pour des programmateurs. Si quelqu'un se sent dParticiper à ce projet très volontiers.
-L’Arbre des croyances – Le Radeau des cimes. Un jeu immersif d’exploration et de révision de nos croyances, associant cartographie mentale, intelligence artificielle, questionnement philosophique et voyage dans des paysages imaginaires.
-# L’Arbre des croyances
-## Le Radeau des cimes
+# Le Jardin des croyances
 
-*Un voyage au cœur de nos propres croyances.*
+*Un voyage à bord du Radeau des cimes, un jeu d’exploration philosophique d’AlturLab.*
 
-Un projet original de création ludique, philosophique et numérique développé par AlturLab.
+Vous embarquez sur un dirigeable et survolez une forêt. Chaque arbre représente un domaine de votre vie. Vous choisissez celui du travail, de la famille ou de l’amour. À hauteur de la canopée, une cabane vous attend. C’est là que vous rencontrez l’oracle et que le voyage prend un tour personnel. Quelle idée avez-vous apportée avec vous, et d’où vous vient-elle ?
 
-« collaboration wanted lien: https://github.com/AlturForge/arbre-des-croyances/issues/1
+[Découvrir le site de présentation](https://alturforge.github.io/arbre-des-croyances/) · [Participer au projet](https://github.com/AlturForge/arbre-des-croyances/issues/1)
+
+## Une escale dans l’arbre du travail
+
+Imaginez que vous arriviez avec cette conviction : « Pour bien faire mon travail, je dois toujours être disponible. » L’oracle pourrait vous demander : « À quand remonte la dernière fois où vous avez eu cette impression ? » Vous racontez qu’un collègue vous a appelé dimanche. La suite dépend de votre récit. Si vous étiez de garde, la question porte sur un engagement précis. Si vous avez décroché par crainte de décevoir un ami, une autre branche apparaît, celle de l’amitié. C’est vous qui décidez si vous voulez la suivre.
+
+Cet exemple illustre le dialogue que nous cherchons à construire. Une escale peut se terminer par une reformulation, par une conviction que vous comprenez mieux ou par une question que vous emportez dans le dirigeable.
+
+## Où en est le projet ?
+
+Le film d’introduction existe. Gilles, le narrateur à l’accent québécois, accueille le visiteur et le conduit jusqu’à l’arbre. Pour la suite du montage, sa voix est souhaitée à vitesse naturelle. Le premier prototype de l’oracle permet de parcourir les quatre questions par écrit. Le dialogue libre en français, notamment à la voix sur téléphone, reste à valider.
+
+**La prochaine étape est de pouvoir vivre une première escale de bout en bout.** À la fin du film, un visiteur doit pouvoir formuler sa propre question, à voix haute ou au clavier, puis entendre une relance qui tienne compte de ce qu’il vient de dire.
+
+## Contribuer
+
+Si vous aimez programmer et que cette première escale vous tente, vous êtes les bienvenus. Une contribution concrète serait de tester sur téléphone le passage du film à la conversation. Si l’oracle répond à côté, un exemple inventé suffit pour nous aider : indiquez la phrase prononcée, le texte reconnu à l’écran et la réponse obtenue. Cela permet de comprendre à quel moment le dialogue s’est égaré. [Rejoindre la discussion sur GitHub](https://github.com/AlturForge/arbre-des-croyances/issues/1)
+
+Le projet a d’abord porté le nom de *L’Arbre des croyances*, conservé dans le nom du dépôt. Les sections qui suivent décrivent le jeu envisagé. Le journal du 3 décembre conserve les détails du premier montage et des essais locaux.
 
 ## 1. Origine du projet
 
@@ -285,7 +299,7 @@ www.alturlab.org
 
 ---
 
-## 13. Journal de reprise — 3 décembre 2026
+## 13. Archives de production — séance du 3 décembre 2026
 
 **Nom courant : Le Jardin des croyances.** Le nom technique du dépôt reste `arbre-des-croyances`. Le concept fondateur ci-dessus est conservé. L'objectif immédiat est de valider la continuité entre le film introductif et un oracle réellement interactif, avant de perfectionner le film.
 
@@ -356,4 +370,4 @@ Le texte long d'embarquement doit être récupéré intégralement du dossier Te
 
 **Continuité hors du PC actuel :** prévoir une copie portable du projet et de Piper avant le départ du 7 décembre. Un NAS Synology peut servir au stockage et éventuellement héberger un service de synthèse et/ou d'IA selon son modèle, son système et ses ressources. Ne pas présumer que le programme Windows peut tourner directement sur le NAS. L'architecture et la sécurité de l'accès distant restent à étudier avec un informaticien.
 
-**Point d'arrêt exact :** film V2 visionné, nouveau panorama de l'oracle accepté, prototype écrit fonctionnel, micro refusé, autorisations Windows déjà activées. Aucune connexion à une IA réelle ni intégration finale film-oracle validée. Reprendre ici.
+**À la fin de cette séance :** film V2 visionné, nouveau panorama de l'oracle accepté, prototype écrit fonctionnel, micro refusé, autorisations Windows déjà activées. Aucune connexion à une IA réelle ni intégration finale film-oracle validée.
