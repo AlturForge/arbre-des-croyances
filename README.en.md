@@ -2,6 +2,8 @@
 
 [Version française](README.md) · [Collaborators wanted](https://github.com/AlturForge/arbre-des-croyances/issues/1)
 
+This game grew out of conversations about epistemology with my science teacher. They got me thinking about what I’m basing a claim on when I say “I know” or “I believe.”
+
 Aboard the *Radeau des cimes* (Canopy Raft), you fly over a forest. How many trees would it take to represent everything you believe? How many branches just for the convictions you acquired at school? Each time you play, you draw a little more of your own forest. You can spend a whole session mapping one tree, or pause on a single branch to explore a belief with the oracle.
 
 [Visit the project website](https://alturforge.github.io/arbre-des-croyances/)
