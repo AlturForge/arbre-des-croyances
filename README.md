@@ -1,28 +1,12 @@
 # Le Jardin des croyances
 
-*Un voyage à bord du Radeau des cimes, un jeu d’exploration philosophique d’AlturLab.*
+[Cherche collaboration](https://github.com/AlturForge/arbre-des-croyances/issues/1)
 
-Vous embarquez sur un dirigeable et survolez une forêt. Chaque arbre représente un domaine de votre vie. Vous choisissez celui du travail, de la famille ou de l’amour. À hauteur de la canopée, une cabane vous attend. C’est là que vous rencontrez l’oracle et que le voyage prend un tour personnel. Quelle idée avez-vous apportée avec vous, et d’où vous vient-elle ?
+À bord du Radeau des cimes, vous survolez une forêt. Combien d’arbres faudrait-il pour représenter tout ce que vous croyez ? Combien de branches pour les seules convictions que vous avez acquises à l’école ? Au fil des parties, vous dessinez votre forêt personnelle. Vous pouvez passer une séance entière à en cartographier un arbre ou vous arrêter sur une seule branche pour examiner une croyance avec l’oracle.
 
-[Découvrir le site de présentation](https://alturforge.github.io/arbre-des-croyances/) · [Participer au projet](https://github.com/AlturForge/arbre-des-croyances/issues/1)
+[Découvrir le site de présentation](https://alturforge.github.io/arbre-des-croyances/)
 
-## Une escale dans l’arbre du travail
-
-Imaginez que vous arriviez avec cette conviction : « Pour bien faire mon travail, je dois toujours être disponible. » L’oracle pourrait vous demander : « À quand remonte la dernière fois où vous avez eu cette impression ? » Vous racontez qu’un collègue vous a appelé dimanche. La suite dépend de votre récit. Si vous étiez de garde, la question porte sur un engagement précis. Si vous avez décroché par crainte de décevoir un ami, une autre branche apparaît, celle de l’amitié. C’est vous qui décidez si vous voulez la suivre.
-
-Cet exemple illustre le dialogue que nous cherchons à construire. Une escale peut se terminer par une reformulation, par une conviction que vous comprenez mieux ou par une question que vous emportez dans le dirigeable.
-
-## Où en est le projet ?
-
-Le film d’introduction existe. Gilles, le narrateur à l’accent québécois, accueille le visiteur et le conduit jusqu’à l’arbre. Pour la suite du montage, sa voix est souhaitée à vitesse naturelle. Le premier prototype de l’oracle permet de parcourir les quatre questions par écrit. Le dialogue libre en français, notamment à la voix sur téléphone, reste à valider.
-
-**La prochaine étape est de pouvoir vivre une première escale de bout en bout.** À la fin du film, un visiteur doit pouvoir formuler sa propre question, à voix haute ou au clavier, puis entendre une relance qui tienne compte de ce qu’il vient de dire.
-
-## Contribuer
-
-Si vous aimez programmer et que cette première escale vous tente, vous êtes les bienvenus. Une contribution concrète serait de tester sur téléphone le passage du film à la conversation. Si l’oracle répond à côté, un exemple inventé suffit pour nous aider : indiquez la phrase prononcée, le texte reconnu à l’écran et la réponse obtenue. Cela permet de comprendre à quel moment le dialogue s’est égaré. [Rejoindre la discussion sur GitHub](https://github.com/AlturForge/arbre-des-croyances/issues/1)
-
-Le projet a d’abord porté le nom de *L’Arbre des croyances*, conservé dans le nom du dépôt. Les sections qui suivent décrivent le jeu envisagé. Le journal du 3 décembre conserve les détails du premier montage et des essais locaux.
+**Où en est le projet ?** Dans le film actuel, on entend les oiseaux et l’on passe devant des arbres. Celui de l’argent porte déjà un nom. Un premier prototype permet de parcourir les quatre questions au clavier. Le survol interactif, la construction des branches par dictée, le compte personnel et le dialogue libre avec l’oracle font partie du jeu à développer.
 
 ## 1. Origine du projet
 
@@ -32,7 +16,7 @@ Ces croyances ne sont pas indépendantes les unes des autres. Elles s'organisent
 
 Mais dans quelle mesure avons-nous véritablement choisi nos croyances ? Sont-elles toujours pertinentes ? Pourrions-nous les modifier ? Et que deviendrions-nous si certaines d'entre elles venaient à disparaître ?
 
-L'Arbre des croyances propose d'explorer ces questions sous une forme ludique, immersive et interactive.
+Le Jardin des croyances propose d'explorer ces questions sous une forme ludique, immersive et interactive.
 
 Initialement conçu comme un jeu de société destiné à plusieurs participants, le projet évolue aujourd'hui vers une application numérique individuelle accompagnée par une intelligence artificielle.
 
@@ -48,44 +32,36 @@ Chaque arbre possède des branches, des ramifications et des interconnexions. Ch
 
 Le voyage devient ainsi une exploration de sa propre architecture mentale.
 
-## 3. La cartographie des croyances
+## 3. Cartographier ses croyances à deux échelles
 
-Au cours de son voyage, le joueur construit progressivement son propre paysage de croyances.
+### Premier temps — Découvrir et nommer sa forêt depuis le dirigeable
 
-Il peut explorer différentes familles :
+Peu après le décollage, des panneaux se laissent lire dans la canopée. « L’argent », puis « La famille », « Ce que j’ai appris à l’école », « Le travail », « L’amour »… Le survol est assez rapide pour qu’on saisisse d’abord l’étendue de la forêt. On peut aussi y apercevoir des arbres consacrés au corps, à la justice, à la religion, à la réussite ou à la mort. On aura le temps de revenir.
 
-- La famille et l'éducation
-- La patrie et l'identité culturelle
-- L'école et la transmission du savoir
-- Le travail et la réussite
-- L'argent et la sécurité
-- L'amour et les relations humaines
-- Le corps et la santé
-- La religion et la spiritualité
-- La politique et la société
-- La morale et la justice
-- L'image de soi
-- La liberté et le bonheur
-- Le vieillissement et la mort
-- Notre représentation du monde
+Les premiers noms sont proposés par le jeu. Puis vient le tour du joueur : quel arbre manque à son paysage ? Il peut en ajouter plusieurs et inscrire sur leurs panneaux les mots qu’il emploie lui-même. Quelqu’un qui a passé sa vie à enseigner pourrait ainsi tenir à distinguer « Ce que j’ai appris à l’école » de « Ce que mes élèves m’ont appris ». Cette première carte, encore sommaire, lui sert à choisir où se poser.
 
-Cette liste n'est ni exhaustive ni imposée. Le joueur peut créer de nouvelles familles, déplacer des croyances, établir des connexions et développer ses propres ramifications.
+### Second temps — Se poser pour dessiner les ramifications d’un arbre
 
-Deux personnes ne posséderont jamais exactement le même arbre.
+Après une première rencontre avec l’oracle, le joueur peut consacrer une escale à la cartographie détaillée. Un seul arbre, celui des croyances acquises à l’école, pourrait porter des centaines, voire des milliers de convictions. Comment retrouver l’une d’elles ? Le joueur choisit une branche, dicte ce qu’il veut y inscrire et voit ses mots apparaître sur une étiquette. Il peut ensuite repartir de cette étiquette pour créer une sous-branche, puis une ramification plus fine encore.
 
-## 4. Règles du jeu
+Prenons le souvenir d’un joueur qui se dit : « À l’école, j’ai retenu qu’en Suisse, on gagnait toujours. » Voici comment il pourrait construire son arbre à la voix :
 
-L'application est conçue pour un seul joueur, accompagné par une intelligence artificielle.
+- **Arbre** — Ce que j’ai appris à l’école
+  - **Branche** — L’histoire suisse
+    - **Étiquette dictée** — « Dans les récits dont je me souviens, on gagnait toujours. »
+      - **Morgarten** — « Qu’est-ce que j’ai retenu du récit de cette bataille ? »
+      - **L’Escalade** — « Chez moi, on racontait aussi cet épisode. »
+      - **Sion** — « Je me souviens du nom, mais de quel épisode s’agissait-il ? »
 
-Il n'existe ni adversaire, ni classement, ni obligation de parvenir à une conclusion particulière.
+Le dessin restitue ce que ce joueur se souvient avoir appris. Plus tard, il pourra préciser une étiquette, ajouter un souvenir ou examiner avec l’oracle ce « toujours » qu’il avait inscrit sur la branche commune. Le jeu peut ainsi se poursuivre aussi longtemps que le joueur découvre des ramifications. Son ambition est de construire, au fil du temps, une représentation aussi complète que possible de son univers de croyances.
 
-### Première étape : choisir une destination
+## 4. Déroulement d’une partie
 
-Le joueur sélectionne une famille de croyances qu'il souhaite explorer.
+### Première escale — Choisir un arbre et rencontrer l’oracle
 
-Le Radeau des cimes se dirige vers le paysage correspondant et se pose sur l'une des branches de l'arbre choisi.
+À l’issue du premier survol, le joueur choisit un arbre. Le dirigeable s’y pose, près de la cabane de l’oracle. Pour cette première rencontre, il choisit une croyance de cet arbre et l’examine à l’aide des quatre questions inspirées de Byron Katie.
 
-### Deuxième étape : identifier une croyance
+### Formuler une croyance
 
 Le joueur formule une croyance personnelle ou sélectionne une croyance parmi celles proposées à titre d'exemple.
 
@@ -100,13 +76,13 @@ Quelques exemples :
 
 L'intelligence artificielle peut l'aider à préciser sa formulation, sans lui attribuer des convictions qu'il n'a pas exprimées.
 
-### Troisième étape : explorer la croyance
+### Retrouver une situation vécue
 
 Le joueur est invité à examiner l'origine de sa croyance, son histoire, les circonstances dans lesquelles elle apparaît et les conséquences qu'elle peut avoir dans sa vie quotidienne.
 
 Il peut également indiquer son degré de conviction et déterminer s'il souhaite approfondir son exploration.
 
-### Quatrième étape : le questionnement
+### Les quatre questions
 
 Cette phase s'inspire notamment de The Work, la méthode de questionnement développée par Byron Katie.
 
@@ -121,7 +97,7 @@ Ces interrogations constituent un point de départ, et non un questionnaire méc
 
 L'intelligence artificielle adapte ses relances aux réponses du joueur. Elle peut proposer des hypothèses alternatives, inviter à examiner des contre-exemples, distinguer les faits des interprétations ou mettre en évidence certaines présuppositions.
 
-### Cinquième étape : la révision
+### Décider de la suite à donner à cette croyance
 
 À l'issue du dialogue, le joueur reste entièrement libre de décider ce qu'il souhaite faire de sa croyance.
 
@@ -136,13 +112,9 @@ Il peut :
 
 La révision d'une croyance n'implique pas nécessairement son abandon. Une croyance peut également être renforcée lorsqu'elle résiste au questionnement.
 
-### Sixième étape : reprendre le voyage
+### Après la première escale, choisir la suite
 
-Le Radeau des cimes quitte sa branche et poursuit son exploration.
-
-Le joueur peut rejoindre un autre arbre, découvrir une croyance apparentée ou revenir sur une ancienne escale.
-
-Son paysage mental évolue progressivement au fil de ses découvertes.
+Le joueur peut rester sur le même arbre pour examiner une deuxième croyance, ou rejoindre un autre arbre et y reprendre le dialogue. Il peut aussi remonter à bord, choisir un arbre depuis les airs et s’y poser pour le cartographier. Dans ce cas, il dicte des branches et des sous-branches aussi longtemps qu’il le souhaite. Il décide lui-même du moment où l’une de leurs étiquettes mérite une nouvelle rencontre avec l’oracle.
 
 ## 5. Le rôle fondamental de l'intelligence artificielle
 
@@ -186,21 +158,15 @@ L'objectif est de créer une expérience esthétique, contemplative et immersive
 
 Contrairement à de nombreux jeux vidéo, la vitesse n'est pas une qualité recherchée.
 
-## 7. La mémoire du voyage
+## 7. Retrouver sa forêt d’une partie à l’autre
 
-Le joueur pourra, s'il le souhaite, conserver une trace de ses explorations.
+Dans le jeu envisagé, chaque joueur dispose d’un compte personnel. En se reconnectant, il retrouve les arbres qu’il a nommés, les branches qu’il a dessinées et les étiquettes qu’il a dictées. Il peut reprendre la branche laissée en suspens à la dernière partie, même si elle n’a encore fait l’objet d’aucun dialogue.
 
-Un carnet de voyage permettra de retrouver les croyances examinées, les questions rencontrées, les reformulations personnelles et les évolutions successives de son arbre.
-
-Ce carnet ne sera pas un bulletin de performance psychologique.
-
-Il constituera une cartographie personnelle, évolutive et confidentielle.
-
-Le joueur devra pouvoir supprimer ses données et choisir ce qu'il souhaite conserver.
+S’il le souhaite, il garde aussi une trace des questions examinées avec l’oracle et des formulations successives d’une croyance. Cette carte et ce carnet sont personnels. Le joueur choisit ce qu’il conserve et doit pouvoir effacer ses données.
 
 ## 8. Philosophie du projet
 
-L'Arbre des croyances s'inscrit dans une démarche d'exploration de la pensée, de la logique et de la liberté intellectuelle.
+Le Jardin des croyances s'inscrit dans une démarche d'exploration de la pensée, de la logique et de la liberté intellectuelle.
 
 Il ne cherche pas à produire des individus qui pensent tous de la même manière.
 
@@ -221,9 +187,9 @@ Le projet sera développé progressivement.
 ### Phase 1 — Prototype fonctionnel
 
 - Interface Web accessible sur GitHub Pages.
-- Sélection des familles de croyances.
+- Survol des arbres à panneaux, ajout de familles personnelles et choix du lieu de la première escale.
 - Création de croyances personnelles.
-- Première cartographie interactive.
+- Création de branches et de sous-branches par dictée, avec affichage du texte sur la branche choisie.
 - Intégration des paysages originaux.
 - Mécanisme de questionnement et de révision.
 - Premiers essais du dialogue avec une intelligence artificielle.
@@ -234,7 +200,7 @@ Le projet sera développé progressivement.
 - Évaluation de la pertinence des questions et des relances.
 - Personnalisation du parcours.
 - Connexions entre les croyances.
-- Carnet de voyage confidentiel.
+- Compte personnel permettant de retrouver et de compléter la même carte entre deux parties.
 
 ### Phase 3 — Immersion audiovisuelle
 
@@ -277,7 +243,7 @@ L'application constitue une création indépendante et ne revendique aucune affi
 
 ## 12. Statut du projet et propriété intellectuelle
 
-L'Arbre des croyances est actuellement en cours de développement.
+Le Jardin des croyances est actuellement en cours de développement.
 
 Ce dépôt présente les principes fondateurs du projet ainsi que les étapes de construction de son prototype numérique.
 
@@ -289,8 +255,6 @@ Les modalités de réutilisation des méthodes et ressources externes seront vé
 
 ---
 
-**L’Arbre des croyances – Le Radeau des cimes**
-
 Un projet AlturLab.
 
 www.alturlab.org
@@ -300,6 +264,8 @@ www.alturlab.org
 ---
 
 ## 13. Archives de production — séance du 3 décembre 2026
+
+*Ce journal décrit les essais et les priorités de cette séance. Le parcours envisagé aujourd’hui est décrit aux sections 3 et 4.*
 
 **Nom courant : Le Jardin des croyances.** Le nom technique du dépôt reste `arbre-des-croyances`. Le concept fondateur ci-dessus est conservé. L'objectif immédiat est de valider la continuité entre le film introductif et un oracle réellement interactif, avant de perfectionner le film.
 
