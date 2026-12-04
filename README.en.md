@@ -4,9 +4,9 @@
 
 Conversations about epistemology with my science teacher inspired me to question what we take for granted and show how our beliefs fit together. One day someone said, “What you’re doing is fascinating. You should turn it into a board game!” The idea stayed with me for years and eventually took the form of a garden where anyone can map their beliefs.
 
-Aboard the *Radeau des cimes* (Canopy Raft), you fly over a forest. How many trees would it take to represent everything you believe? How many branches just for the convictions you acquired at school? Each time you play, you draw a little more of your own forest. You can spend a whole session mapping one tree, or pause on a single branch to explore a belief with the oracle.
+The Garden of Beliefs is an immersive game where players map their beliefs, explore them with the oracle and, if they wish, put them into new words.
 
-[Visit the project website](https://alturforge.github.io/arbre-des-croyances/)
+[Explore the garden in pictures](https://alturforge.github.io/arbre-des-croyances/#galerie)
 
 **Where does the project stand?** The game’s concept and writing have taken shape over a long period of reflection. Early experiments helped me work out how players would find their way through the game. I’m now looking for technical collaborators to bring the interactive forest and its oracle to life.
 
