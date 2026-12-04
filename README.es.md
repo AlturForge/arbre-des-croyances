@@ -10,8 +10,6 @@ El jardín de las creencias es un juego inmersivo en el que cada jugador traza u
 
 **¿En qué punto está el proyecto?** El concepto del juego y sus textos son fruto de una larga reflexión. Las primeras pruebas me ayudaron a definir el recorrido del jugador. Ahora busco colaboradores con experiencia técnica para dar vida al bosque interactivo y a su oráculo.
 
-En la película actual se oyen pájaros y se ven pasar los árboles. El del dinero ya tiene nombre. Un primer prototipo permite recorrer las cuatro preguntas con el teclado. Quedan por desarrollar el vuelo interactivo, la creación de ramas mediante dictado, la cuenta personal y la conversación libre con el oráculo.
-
 ## 1. Origen del proyecto
 
 A lo largo de la vida adquirimos una enorme variedad de creencias. Algunas nos llegan de la familia. Otras proceden de la escuela, de nuestra cultura, del entorno social, de la profesión o de lo que hemos vivido en primera persona.
