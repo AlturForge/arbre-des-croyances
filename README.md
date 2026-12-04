@@ -2,7 +2,7 @@
 
 [Read in English](README.en.md) · [Leer en español](README.es.md) · [Cherche collaboration](https://github.com/AlturForge/arbre-des-croyances/issues/1)
 
-Ce jeu est né de conversations sur l’épistémologie avec mon professeur de sciences. Elles m’ont amené à me demander sur quoi je m’appuie quand je dis « je sais » ou « je crois ».
+Mes conversations sur l’épistémologie avec mon professeur de sciences m’ont donné l’habitude de demander, quand quelqu’un avançait un peu vite une certitude, ce qui lui permettait d’en être si sûr. Un jour, on m’a répondu : « Mais ce que tu fais, c’est passionnant. Tu devrais en faire un jeu de société ! » J’ai gardé cette idée en tête pendant des années. Peu à peu, j’ai imaginé un jardin où chacun pourrait cartographier ses croyances, découvrir les liens entre elles et s’arrêter sur l’une d’elles pour se demander d’où elle lui vient.
 
 À bord du Radeau des cimes, vous survolez une forêt. Combien d’arbres faudrait-il pour représenter tout ce que vous croyez ? Combien de branches pour les seules convictions que vous avez acquises à l’école ? Au fil des parties, vous dessinez votre forêt personnelle. Vous pouvez passer une séance entière à en cartographier un arbre ou vous arrêter sur une seule branche pour examiner une croyance avec l’oracle.
 
