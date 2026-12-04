@@ -8,7 +8,9 @@ Aboard the *Radeau des cimes* (Canopy Raft), you fly over a forest. How many tre
 
 [Visit the project website](https://alturforge.github.io/arbre-des-croyances/)
 
-**Where does the project stand?** In the current film, you hear birds as the trees go by. The money tree already has a name. A first prototype lets you work through the four questions using a keyboard. Interactive flight, dictating branches, personal accounts and open-ended conversation with the oracle are all planned features.
+**Where does the project stand?** The game’s concept and writing have taken shape over a long period of reflection. Early experiments helped me work out how players would find their way through the game. I’m now looking for technical collaborators to bring the interactive forest and its oracle to life.
+
+In the current film, you hear birds as the trees go by. The money tree already has a name. A first prototype lets you work through the four questions using a keyboard. Interactive flight, dictating branches, personal accounts and open-ended conversation with the oracle are all planned features.
 
 ## 1. How the project began
 
