@@ -6,19 +6,15 @@
 
 Le Jardin est né d'une remarque. Son créateur reprenait les gens sur leurs croyances, jusqu'au jour où quelqu'un lui a dit : « C'est génial — tu devrais en faire un jeu de société. » Il a réfléchi longtemps à la manière de structurer la remise en cause de nos croyances, avec son professeur de sciences. Le Jardin des Créateurs est ce jeu devenu voyage.
 
-Le Jardin des Créateurs est un voyage dans son propre univers intérieur — une école d'épistémologie en forme de labyrinthe.
+## Participer
 
-On y entre par un aéroport des départs. De là, des portes s'ouvrent et des vaisseaux attendent : chacun choisit les siens, puis traverse, à son rythme, des régions de lui-même. Il n'y a ni ligne droite ni fin obligatoire : on revient sur ses pas, on bifurque, on repart. Le voyage ne s'arrête jamais vraiment.
+Le Jardin grandit par ses visiteurs. Chacun peut proposer une porte : une scène, un discours, un monde. Trois chemins : envoyer ses fichiers et nous laisser le montage ; déposer soi-même dans le projet ; ou, pour les développeurs, proposer une intégration. Rien n'entre dans le Jardin sans l'accord de son créateur : chaque proposition est regardée, essayée, puis acceptée ou renvoyée avec des suggestions. L'auteur garde ses droits ; il autorise seulement la présentation de sa porte dans le Jardin.
 
-Au cœur du Jardin se dresse l'arbre des croyances. Chacun peut y cartographier les siennes — ce qu'il tient pour vrai sur le monde, sur les autres, sur lui-même — et voir comment elles se tiennent, se ramifient, se renforcent. Dessiner cette carte, c'est commencer à choisir ses croyances plutôt qu'à les subir.
+## Le voyage
 
-Le questionnement du Jardin est le sien propre. Il ne sert pas seulement à défaire : croire peut aussi construire, renforcer, élaborer. Une croyance examinée peut être gardée, nuancée, transformée — ou remplacée par une croyance choisie.
+Le Jardin des Créateurs est un voyage dans son propre univers intérieur — une école d'épistémologie en forme de labyrinthe. On y entre par un aéroport des départs : des portes s'ouvrent, des vaisseaux attendent, chacun choisit les siens et traverse, à son rythme, des régions de lui-même. Ni ligne droite ni fin obligatoire : on bifurque, on revient, on repart.
 
-Des portails ouvrent vers les grandes approches de l'étude des croyances — liens extérieurs ou pages du projet — pour qui veut prolonger le voyage par les sources.
-
-Et le Jardin grandit par ses visiteurs : chacun peut devenir créateur et proposer sa propre porte. Chaque proposition est lue et approuvée avant d'entrer dans le Jardin ; rien ne s'y ajoute sans regard. C'est ce qui rendra ce voyage infini.
-
-Au bout du chemin, une seule direction : le retour au réel. Le Jardin ne retient personne ; il renvoie chacun à sa vie, un peu plus auteur de ce qu'il croit.
+Au cœur du Jardin, l'arbre des croyances : chacun y cartographie les siennes, pour apprendre à les choisir plutôt qu'à les subir. Le questionnement du Jardin est le sien propre — croire peut défaire, mais aussi construire, renforcer, élaborer. Des portails ouvrent vers les grandes approches de l'étude des croyances. Au bout du chemin, une seule direction : le retour au réel.
 
 **Ouverture publique : début 2027, à [jeu.alturlab.org](https://jeu.alturlab.org).**
 
