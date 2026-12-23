@@ -4,6 +4,8 @@
 
 *Become the creator of your own beliefs. Forge your inner world.*
 
+The Garden was born of a remark. Its creator used to challenge people on their beliefs, until one day someone said to him: “That’s brilliant — you should make a board game of it.” He thought for a long time about how to structure the questioning of our beliefs, together with his science teacher. The Garden of Creators is that game become a voyage.
+
 The Garden of Creators is a journey through one's own inner universe — a school of epistemology in the shape of a labyrinth.
 
 You enter through an airport of departures. From there, doors open and ships are waiting: each traveller chooses their own, then crosses, at their own pace, regions of themselves. There is no straight line and no compulsory end: you retrace your steps, branch off, set out again. The journey never truly stops.

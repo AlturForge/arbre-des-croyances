@@ -4,6 +4,8 @@
 
 *Convertirse en el creador de las propias creencias. Forjar el propio mundo interior.*
 
+El jardín nació de una observación. Su creador cuestionaba a la gente sobre sus creencias, hasta que un día alguien le dijo: «Es genial — deberías hacer un juego de mesa con ello». Pasó mucho tiempo reflexionando sobre cómo estructurar el cuestionamiento de nuestras creencias, junto a su profesor de ciencias. El jardín de los creadores es ese juego convertido en viaje.
+
 El jardín de los creadores es un viaje por el propio universo interior: una escuela de epistemología con forma de laberinto.
 
 Se entra por un aeropuerto de salidas. Desde allí se abren puertas y esperan naves: cada quien elige las suyas y atraviesa, a su ritmo, regiones de sí mismo. No hay línea recta ni final obligatorio: se vuelve sobre los propios pasos, se bifurca, se parte de nuevo. El viaje nunca se detiene del todo.

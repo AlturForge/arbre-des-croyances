@@ -4,6 +4,8 @@
 
 *Devenir le créateur de ses propres croyances. Forger son monde intérieur.*
 
+Le Jardin est né d'une remarque. Son créateur reprenait les gens sur leurs croyances, jusqu'au jour où quelqu'un lui a dit : « C'est génial — tu devrais en faire un jeu de société. » Il a réfléchi longtemps à la manière de structurer la remise en cause de nos croyances, avec son professeur de sciences. Le Jardin des Créateurs est ce jeu devenu voyage.
+
 Le Jardin des Créateurs est un voyage dans son propre univers intérieur — une école d'épistémologie en forme de labyrinthe.
 
 On y entre par un aéroport des départs. De là, des portes s'ouvrent et des vaisseaux attendent : chacun choisit les siens, puis traverse, à son rythme, des régions de lui-même. Il n'y a ni ligne droite ni fin obligatoire : on revient sur ses pas, on bifurque, on repart. Le voyage ne s'arrête jamais vraiment.
